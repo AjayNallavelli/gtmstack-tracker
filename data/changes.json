@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-29",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-11-28",
   "tool_id": "woodpecker",
   "tool": "Woodpecker",
