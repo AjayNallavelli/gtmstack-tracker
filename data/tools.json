@@ -1702,6 +1702,66 @@
       "price_display": ""
     },
     {
+      "id": "firecrawl-alexandria",
+      "name": "Firecrawl Alexandria",
+      "website": "https://alexandria.firecrawl.dev/categories/people",
+      "category": "Data & enrichment",
+      "categories": [
+        "Data & enrichment"
+      ],
+      "description": "Firecrawl Alexandria runs on Firecrawl plans: people and company data from many providers, including Apollo, through one Firecrawl API key and one Firecrawl credit balance. Each lookup costs the tool's listed price in Firecrawl credits.",
+      "pricing_url": "https://www.firecrawl.dev/pricing",
+      "date_checked": "2026-12-01",
+      "pricing_status": "public",
+      "pricing_verified": true,
+      "billing_note": "Firecrawl plans, monthly or annual (Hobby to Growth save 16.7%, Scale 20%). Firecrawl Alexandria lookups use the same Firecrawl credits at each tool's listed price, and finding tools is free. Pay-as-you-go Firecrawl credits on paid plans",
+      "verification_note": "",
+      "tiers": [
+        {
+          "plan": "Firecrawl Hobby",
+          "monthly_usd": 19,
+          "annual_monthly_usd": 16,
+          "limits": "5,000 Firecrawl credits/mo",
+          "note": "Firecrawl plan; lookup cost varies by tool"
+        },
+        {
+          "plan": "Firecrawl Standard",
+          "monthly_usd": 99,
+          "annual_monthly_usd": 83,
+          "limits": "100,000 Firecrawl credits/mo",
+          "note": ""
+        },
+        {
+          "plan": "Firecrawl Growth",
+          "monthly_usd": 399,
+          "annual_monthly_usd": 333,
+          "limits": "500,000 Firecrawl credits/mo",
+          "note": ""
+        },
+        {
+          "plan": "Firecrawl Scale",
+          "monthly_usd": 749,
+          "annual_monthly_usd": 599,
+          "limits": "1,000,000 Firecrawl credits/mo; unused Firecrawl credits roll over one month",
+          "note": ""
+        },
+        {
+          "plan": "Firecrawl Enterprise",
+          "monthly_usd": null,
+          "annual_monthly_usd": null,
+          "limits": "",
+          "note": "Custom"
+        }
+      ],
+      "affiliate_url": "",
+      "affiliate_program": "",
+      "featured": false,
+      "starting_price_usd": 16,
+      "fetch_method": "http",
+      "has_free_plan": false,
+      "price_display": ""
+    },
+    {
       "id": "allegrow",
       "name": "Allegrow",
       "website": "https://www.allegrow.co",

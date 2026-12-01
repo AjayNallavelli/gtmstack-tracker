@@ -5,7 +5,7 @@ GTMStack Tracker is a static website that lists AI sales and outbound tools (AI 
 ## Layout
 
 ```
-data/tools.json           # the dataset: 39 tools, tiers, pricing URLs, affiliate_url (blank)
+data/tools.json           # the dataset: 40 tools, tiers, pricing URLs, affiliate_url (blank)
 data/VERIFICATION.md      # per-tool verification status (public / partial / contact_sales)
 data/snapshots/YYYY-MM-DD # daily raw text (.txt) + extracted pricing lines/price points (.json)
 data/changes.json         # change log produced by the diff (feeds /changes/ and RSS)
