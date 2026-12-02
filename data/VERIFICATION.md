@@ -36,6 +36,7 @@ Status: **public** = USD prices published and transcribed; **partial** = some ti
 | People Data Labs | Data & enrichment | public | https://www.peopledatalabs.com/pricing | Annual saves 20% |
 | Hunter | Data & enrichment | public | https://hunter.io/pricing | Monthly vs yearly (save 30%) |
 | FullEnrich | Data & enrichment | public | https://fullenrich.com/pricing | Credit slider; rollover 3 months (monthly) / 12 months (yearly) |
+| Firecrawl Alexandria | Data & enrichment | public | https://www.firecrawl.dev/pricing | Added 2026-12-01. Firecrawl plans, monthly vs annual; Firecrawl Alexandria lookups use the same Firecrawl credits at each tool's listed price |
 | Findymail | Data & enrichment | public | https://www.findymail.com/pricing/ | Plain HTTP fetch blocked by a Cloudflare challenge (403); fetched with a browser-fingerprint HTTP client (curl_cffi). |
 | Prospeo | Data & enrichment | public | https://prospeo.io/pricing | Box fetch was blocked; CI (US) headless-Chrome fetch succeeded on 2026-10-19. |
 | BetterContact | Data & enrichment | public | https://bettercontact.rocks/pricing/ | Monthly; annual = 2 months free |
@@ -46,4 +47,4 @@ Status: **public** = USD prices published and transcribed; **partial** = some ti
 | GlockApps | Deliverability & warmup | public | https://glockapps.com/pricing/ | Annual (save 30%) figures shown |
 | EmailGuard | Deliverability & warmup | public | https://emailguard.io/pricing |  |
 
-Totals: 39 tools: 27 public, 5 partial, 7 contact-sales.
+Totals: 40 tools: 28 public, 5 partial, 7 contact-sales.

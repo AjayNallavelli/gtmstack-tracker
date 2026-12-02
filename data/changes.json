@@ -283,6 +283,29 @@
   "summary": "Pricing page could not be fetched; will retry next run."
  },
  {
+  "date": "2026-12-01",
+  "tool_id": "firecrawl-alexandria",
+  "tool": "Firecrawl Alexandria",
+  "type": "baseline",
+  "summary": "Tracking started: 14 price points captured from the pricing page.",
+  "price_points": [
+   "$0",
+   "$1,798",
+   "$16",
+   "$19",
+   "$198",
+   "$333",
+   "$38",
+   "$399",
+   "$5",
+   "$599",
+   "$749",
+   "$798",
+   "$83",
+   "$99"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "tool_id": "zoominfo",
   "tool": "ZoomInfo",

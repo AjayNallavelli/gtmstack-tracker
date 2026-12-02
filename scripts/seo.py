@@ -259,7 +259,7 @@ def _from_price(x):
 APOLLO_CLOSEST = (
     "snovio", "woodpecker", "rocketreach", "hunter", "saleshandy",
     "prospeo", "lusha", "instantly", "findymail", "kaspr",
-    "klenty", "fullenrich", "lemlist", "clay",
+    "klenty", "fullenrich", "lemlist", "clay", "firecrawl-alexandria",
 )
 
 
