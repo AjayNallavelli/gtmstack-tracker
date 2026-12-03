@@ -54,7 +54,7 @@ All generated from `data/tools.json` only (no invented prices; contact-sales too
 
 ## Live hosting (Vercel)
 
-Live at https://gtmstack.vercel.app/. The public site is a static export of `dist/`, rebuilt on every push to `main`.
+Live at https://gtmstack-tracker.vercel.app/. The public site is a static export of `dist/`, rebuilt on every push to `main`.
 
 `.github/workflows/daily.yml` runs daily at 02:30 UTC (08:00 IST), and also on manual dispatch and on code pushes to `main`. A scheduled or manual run does four things in order:
 1. Snapshots and diffs every pricing page.
@@ -93,9 +93,9 @@ Set `base_url` in `site.json` (or `SITE_URL` at build time) to the real domain s
 
 The pricing data behind the site is published as open data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 
-- CSV, one row per plan: [`data/pricing.csv`](data/pricing.csv), also live at https://gtmstack.vercel.app/data/pricing.csv
-- JSON, full tool records: https://gtmstack.vercel.app/data/tools.json
-- Real price and plan changes: https://gtmstack.vercel.app/data/changes.json
-- Monthly Pricing Index (October 2026): https://gtmstack.vercel.app/indexes/2026-10/ — frozen CSV [`data/pricing-index-2026-10.csv`](data/pricing-index-2026-10.csv) (same columns as `pricing.csv`, regenerated from `tools.json` plan rows for that index filename)
+- CSV, one row per plan: [`data/pricing.csv`](data/pricing.csv), also live at https://gtmstack-tracker.vercel.app/data/pricing.csv
+- JSON, full tool records: https://gtmstack-tracker.vercel.app/data/tools.json
+- Real price and plan changes: https://gtmstack-tracker.vercel.app/data/changes.json
+- Monthly Pricing Index (October 2026): https://gtmstack-tracker.vercel.app/indexes/2026-10/ — frozen CSV [`data/pricing-index-2026-10.csv`](data/pricing-index-2026-10.csv) (same columns as `pricing.csv`, regenerated from `tools.json` plan rows for that index filename)
 
-Columns: `tool_id, tool, category, website, pricing_url, pricing_status, plan, monthly_usd, annual_monthly_usd, limits, note, billing_note, has_free_plan, date_checked`. Blank prices mean the vendor doesn't publish one (contact sales). The file is rebuilt on every daily run. Please credit "GTMStack Tracker" with a link to https://gtmstack.vercel.app/.
+Columns: `tool_id, tool, category, website, pricing_url, pricing_status, plan, monthly_usd, annual_monthly_usd, limits, note, billing_note, has_free_plan, date_checked`. Blank prices mean the vendor doesn't publish one (contact sales). The file is rebuilt on every daily run. Please credit "GTMStack Tracker" with a link to https://gtmstack-tracker.vercel.app/.

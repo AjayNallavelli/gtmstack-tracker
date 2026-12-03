@@ -6,7 +6,7 @@ status: DRAFT (not sent — no newsletter provider connected yet)
 
 # GTMStack Tracker #1: the baseline
 
-Hi! This is the first issue of GTMStack Tracker. We now take a snapshot of the pricing pages of **39 AI SDR, cold email, data/enrichment and deliverability tools** every day. When a price, plan or limit changes, it goes into the [What changed](https://gtmstack.vercel.app/changes/) log and into this newsletter.
+Hi! This is the first issue of GTMStack Tracker. We now take a snapshot of the pricing pages of **39 AI SDR, cold email, data/enrichment and deliverability tools** every day. When a price, plan or limit changes, it goes into the [What changed](https://gtmstack-tracker.vercel.app/changes/) log and into this newsletter.
 
 Nothing has "changed" yet, because today is day one. So this issue covers the starting point: what the pages said on **October 19, 2026**.
 
@@ -64,4 +64,4 @@ Credit-based plans (Clay, Apollo, Instantly credits, Prospeo) are where limits t
 *Sponsor slot available: reply to this email for rates.*
 
 ---
-*Some links in future issues may be affiliate links. They're always labelled. Prices can change at any time, so confirm on the vendor's site. Data: [gtmstacktracker.com/data/tools.json](https://gtmstack.vercel.app/data/tools.json).*
+*Some links in future issues may be affiliate links. They're always labelled. Prices can change at any time, so confirm on the vendor's site. Data: [gtmstacktracker.com/data/tools.json](https://gtmstack-tracker.vercel.app/data/tools.json).*

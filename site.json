@@ -1,7 +1,7 @@
 {
   "name": "GTMStack Tracker",
   "tagline": "Pricing history for AI sales & outbound tools",
-  "base_url": "https://gtmstack.vercel.app",
+  "base_url": "https://gtmstack-tracker.vercel.app",
   "featured_price": "$99/month launch price (first 5 sponsors)",
   "newsletter": {
     "provider": "beehiiv",
