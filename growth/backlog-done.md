@@ -7,3 +7,4 @@
 - [ ] e) PartnerStack / Impact free affiliate applications
 - [x] f) Awesome-list PRs for the dataset repo (2026-11-01): apd-core #1015, awesome-pricing #2, awesome-lead-generation #51 (opened).
 - [x] g) October 2026 Pricing Index published 2026-11-05: /indexes/2026-10/ + data/pricing-index-2026-10.csv.
+- [x] h) November 2026 Pricing Index published 2026-12-03: /indexes/2026-11/ + data/pricing-index-2026-11.csv (6 real changes across 6 tools after dedupe; commit 623754a).
