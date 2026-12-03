@@ -1,5 +1,115 @@
 [
  {
+  "date": "2026-12-03",
+  "tool_id": "aisdr",
+  "tool": "AiSDR",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-01",
+  "diff": [
+   "-Black Friday Double",
+   "-Monthly and annual plans bought by 1 Dec get twice the leads"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "snovio",
+  "tool": "Snov.io",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $0.004.",
+  "added": [
+   "$0.004"
+  ],
+  "removed": [],
+  "previous_date": "2026-12-01",
+  "diff": [
+   "-Can I try for free?",
+   "-Sure! Each account comes with 25 free enrichment tokens.",
+   "+Custom data requests",
+   "+Can I try it for free?",
+   "+Of course! Each Snov.io account comes with free monthly enrichment tokens, from 25 tokens on a Free plan to 750 tokens on Ultra Sales Suite plans. You can use them to test and try any enrichment action.",
+   "+Data point enrichment costs",
+   "+vary, starting from 0.2 tokens ($0.004). The cost depends on the data you’re trying to collect (for example, phone numbers start at 10 tokens). You are only charged for the enrichment if data is found."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "lagrowthmachine",
+  "tool": "La Growth Machine",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-01",
+  "diff": [
+   "+Is the Basic plan limited to 3 identities?",
+   "+No. That limit was removed in December 2026: Basic takes as many identities as you need, each billed separately. Active campaigns are unlimited on every paid plan."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "salesloft",
+  "tool": "Salesloft",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $1.3.",
+  "added": [
+   "$1.3"
+  ],
+  "removed": [],
+  "previous_date": "2026-12-01",
+  "diff": [
+   "-Talk to Sales | Salesloft",
+   "+Salesloft Pricing & Packages | Salesloft",
+   "+Add-on categories",
+   "+Additional AI agents & capabilities can be added per seat without forcing you into a higher tier.",
+   "+A lower tech bill",
+   "+Unify your tech stack: Keep what is helpful and eliminate what you no longer need. Salesloft has helped companies reduce tech stack costs by $1.3 million.",
+   "+Read the story",
+   "+$3M+",
+   "+Is there Salesloft pricing per user or per team?",
+   "+Salesloft pricing is per user, for core packages and add-ons. Your Salesloft cost per user depends on the package and add-ons you choose and how many people use Salesloft."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-01",
+  "diff": [
+   "-100",
+   "-No Monthly Limit",
+   "-250",
+   "-No Monthly Limit",
+   "-1,000",
+   "-No Monthly Limit",
+   "-Paid Annual Lookups",
+   "-No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-02",
+  "diff": [
+   "+Credits roll over up to 2x your plan",
+   "+Unused credits roll over month-to-month, up to 2x your monthly allowance. No \"use it or lose it\". Your credits are there when you need them.",
+   "+API access",
+   "+Free API access on all plans. Build custom workflows, integrate with your internal tools, automate prospecting at scale.",
+   "+Team accounts",
+   "+Share credits across your team. Manage users, track usage, and collaborate without paying per seat."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-01",
   "tool_id": "replyio",
   "tool": "Reply.io",
