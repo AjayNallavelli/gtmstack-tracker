@@ -16,6 +16,7 @@
   <tr><td>Median entry price</td><td>{{ idx.median_entry|money }}/mo</td></tr>
   <tr><td>Lowest entry price</td><td>{{ idx.lowest_entry|money }}/mo ({{ idx.lowest_tools|join(', ') }})</td></tr>
   <tr><td>Typed public log rows in {{ idx.month_name }} (price_change / plan_change)</td><td>{{ idx.change_count }}</td></tr>
+  {% if idx.dedupe %}<tr><td>Real changes after dedupe (one per tool; flip-flops and temporary promos excluded)</td><td>{{ idx.real_count }}</td></tr>{% endif %}
   <tr><td>Structured plan raises / cuts hand-updated in tools.json</td><td>{{ idx.raises }} raised / {{ idx.cuts }} cut</td></tr>
   </tbody>
 </table>
@@ -31,6 +32,17 @@
 </table>
 </div>
 
+{% if idx.dedupe %}
+<h2>{{ idx.month_name }}: what really changed</h2>
+<div class="table-wrap">
+<table class="ptable compact">
+  <thead><tr><th>Tool</th><th>Log rows</th><th>Verdict</th><th>What changed</th></tr></thead>
+  <tbody>
+  {% for d in idx.dedupe %}<tr><td><a href="/tools/{{ d.tool_id }}/">{{ d.tool }}</a></td><td>{{ d.rows }}</td><td>{% if d.verdict == 'Real change' %}<strong>{{ d.verdict }}</strong>{% else %}{{ d.verdict }}{% endif %}</td><td>{{ d.what }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
 <h2>{{ idx.month_name }} change log</h2>
 {% if idx.changes %}
 {% for c in idx.changes %}{{ change_block(c, True) }}{% endfor %}

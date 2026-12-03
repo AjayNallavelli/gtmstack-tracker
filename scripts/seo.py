@@ -85,6 +85,10 @@ def enrich(t):
         klenty_fields(t)
     if t["id"] == "prospeo":
         prospeo_fields(t)
+    if t["id"] == "woodpecker":
+        woodpecker_fields(t)
+    if t["id"] == "findymail":
+        findymail_fields(t)
     t["faq"] = tool_faq(t)
     t["summary"] = tool_summary(t)
 
@@ -95,18 +99,24 @@ NOW_YEAR = dt.date.today().year
 SPOTLIGHT = {"clay": "How much does Clay cost? Clay pricing by plan",
              "lemlist": "lemlist pricing: every plan, monthly vs annual",
              "klenty": "Klenty pricing: plans billed annually",
-             "prospeo": "Prospeo pricing: free plan and credit costs"}
+             "prospeo": "Prospeo pricing: free plan and credit costs",
+             "woodpecker": "Woodpecker pricing: Email, Multichannel and LinkedIn plans",
+             "findymail": "Findymail pricing: usage plans, Pro $249 and credit plans"}
 
 # Affiliate CTA picks per page: approved programs from data/affiliates.json only.
 # "seq" = sequencing alternatives, "data" = lead-data tools (lemlist sells a data add-on, so these fit naturally).
 AFF_PICKS = {"lemlist": {"seq": ["woodpecker", "klenty"], "data": ["prospeo", "fullenrich"]},
              "klenty": {"seq": ["woodpecker"], "data": ["prospeo", "fullenrich"]},
              "prospeo": {"data": ["fullenrich"]},
-             "apollo": {"seq": ["woodpecker", "klenty"], "data": ["prospeo", "fullenrich"]}}
+             "apollo": {"seq": ["woodpecker", "klenty"], "data": ["prospeo", "fullenrich"]},
+             "woodpecker": {"seq": ["klenty"], "data": ["prospeo", "fullenrich"]},
+             "findymail": {"data": ["prospeo", "fullenrich"]}}
 # Intro line for the "data" picks (default wording is lemlist-specific).
 AFF_DATA_INTRO = {"klenty": "Need more emails and phone numbers than Klenty's included data credits?",
                   "prospeo": "Want a second email/phone finder to compare against Prospeo?",
-                  "apollo": "Looking for a dedicated email or phone finder instead of Apollo.io's credits?"}
+                  "apollo": "Looking for a dedicated email or phone finder instead of Apollo.io's credits?",
+                  "woodpecker": "Need more contacts than the 100 Lead Finder credits in Woodpecker's Email plan?",
+                  "findymail": "Comparing Findymail with other email and phone finders?"}
 
 # Spotlight tool pages linked from alternatives pages even when the tool is not a category peer.
 ALT_EXTRA_SPOTLIGHT = {"apollo": ["clay"], "instantly": ["clay"]}
@@ -387,6 +397,91 @@ def prospeo_faq(t):
     ]
 
 
+def woodpecker_fields(t):
+    """Answer box, H1, title and meta for /tools/woodpecker/. Numbers come from data/tools.json."""
+    b = _by_plan(t)
+    em, mc, li = b["Email"], b["Multichannel"], b["LinkedIn"]
+    d = nicedate(t["date_checked"])
+    t["answer_box"] = (
+        f"Woodpecker pricing {NOW_YEAR}: from {money(em['annual_monthly_usd'])}/month. The Email plan is {money(em['monthly_usd'])}/month, or "
+        f"{money(em['annual_monthly_usd'])}/month billed annually, for 5,000 emails a month with unlimited team members and email accounts; "
+        f"Multichannel (email + 1 LinkedIn account) is {money(mc['monthly_usd'])}/month or {money(mc['annual_monthly_usd'])}/month annually, and "
+        f"LinkedIn-only is {money(li['monthly_usd'])}/month per account. There is a 14-day free trial (no credit card) but no free plan "
+        f"(verified on woodpecker.co/pricing, {d}).")
+    t["h1"] = f"Woodpecker pricing {NOW_YEAR}: plans, cost per month & annual price"
+    t["seo_title"] = f"Woodpecker Pricing {NOW_YEAR}: Plans from {money(em['annual_monthly_usd'])}/mo, Free Trial & Alternatives"
+    t["seo_desc"] = (f"Woodpecker pricing, verified {t['date_checked']}: Email {money(em['monthly_usd'])}/mo ({money(em['annual_monthly_usd'])} annual), "
+                     f"Multichannel {money(mc['monthly_usd'])}/mo, LinkedIn {money(li['monthly_usd'])}/account. Email-volume tiers, add-ons, 14-day trial and alternatives.")
+    t["self_cta"] = "Try Woodpecker free for 14 days"
+    t["aff_data_intro"] = AFF_DATA_INTRO["woodpecker"]
+
+
+def woodpecker_faq(t):
+    b = _by_plan(t)
+    em, mc, li = b["Email"], b["Multichannel"], b["LinkedIn"]
+    d = nicedate(t["date_checked"])
+    return [
+        {"q": "How much does Woodpecker cost?", "a": t["answer_box"]},
+        {"q": "How much does Woodpecker cost per month?",
+         "a": (f"Billed monthly: Email {money(em['monthly_usd'])}, Multichannel {money(mc['monthly_usd'])} and LinkedIn {money(li['monthly_usd'])} per account. "
+               f"Billed annually: Email {money(em['annual_monthly_usd'])}/month ({money(em['annual_monthly_usd'] * 12)} a year) and Multichannel "
+               f"{money(mc['annual_monthly_usd'])}/month ({money(mc['annual_monthly_usd'] * 12)} a year). The Email plan scales by volume: "
+               f"50k emails $79 ($52.66 annual), 100k $119 ($79.33), 250k $219 ($146), 500k $499 ($332.66) and 1M $999 ($666) per month (checked {d}).")},
+        {"q": "Does Woodpecker have a free plan or free trial?",
+         "a": "Woodpecker has no free plan. It offers a 14-day free trial with no credit card required."},
+        {"q": "Is Woodpecker cheaper if you pay annually?",
+         "a": (f"Yes. Woodpecker lists about 33% off for annual billing: the Email plan drops from {money(em['monthly_usd'])} to {money(em['annual_monthly_usd'])}/month "
+               f"and Multichannel from {money(mc['monthly_usd'])} to {money(mc['annual_monthly_usd'])}/month. LinkedIn accounts are {money(li['monthly_usd'])}/month either way.")},
+        {"q": "What add-ons does Woodpecker charge for?",
+         "a": ("Agency panel $27/month per active client (white label +$5), integrations/API/webhooks/MCP $20/month, and extra warm-ups $5/month per account. "
+               "Each extra LinkedIn account on Multichannel is $29/month.")},
+        {"q": "What are the best Woodpecker alternatives?",
+         "a": ("The closest cold email tools we track are Instantly, Smartlead, lemlist, Saleshandy and Mailshake; Klenty and Reply.io add multichannel sequencing. "
+               "The full list, sorted by price, is on our Woodpecker alternatives page.")},
+    ]
+
+
+def findymail_fields(t):
+    """Answer box, H1, title and meta for /tools/findymail/. Numbers come from data/tools.json."""
+    b = _by_plan(t)
+    fr, ind, pro, team, sc, basic = b["Free"], b["Individual"], b["Pro"], b["Team"], b["Scale"], b["Basic"]
+    d = nicedate(t["date_checked"])
+    t["answer_box"] = (
+        f"Findymail pricing {NOW_YEAR}: usage-based plans from {money(ind['monthly_usd'])}/month. Individual is {money(ind['monthly_usd'])}/month, "
+        f"Pro {money(pro['monthly_usd'])}/month (new on Nov 25, 2026), Team {money(team['monthly_usd'])}/month and Scale {money(sc['monthly_usd'])}/month; "
+        f"a credit-based Basic plan starts at {money(basic['monthly_usd'])}/month ({basic['limits'].split(';')[0]}). "
+        f"There is a free plan with {fr['limits']} (verified on findymail.com/pricing, {d}).")
+    t["h1"] = f"Findymail pricing {NOW_YEAR}: plans, credits & cost per month"
+    t["seo_title"] = f"Findymail Pricing {NOW_YEAR}: Free Plan, Plans from {money(basic['monthly_usd'])}/mo & New Pro $249"
+    t["seo_desc"] = (f"Findymail pricing, verified {t['date_checked']}: free plan, credit Basic {money(basic['monthly_usd'])}/mo, Individual {money(ind['monthly_usd'])}, "
+                     f"Pro {money(pro['monthly_usd'])}, Team {money(team['monthly_usd'])}, Scale {money(sc['monthly_usd'])}/mo. Price history and alternatives.")
+    t["aff_data_intro"] = AFF_DATA_INTRO["findymail"]
+
+
+def findymail_faq(t):
+    b = _by_plan(t)
+    fr, ind, pro, team, sc, basic = b["Free"], b["Individual"], b["Pro"], b["Team"], b["Scale"], b["Basic"]
+    d = nicedate(t["date_checked"])
+    return [
+        {"q": "How much does Findymail cost?", "a": t["answer_box"]},
+        {"q": "How much does Findymail cost per month?",
+         "a": (f"Headline usage-based plans: Individual {money(ind['monthly_usd'])} ({ind['limits'].split('; ')[1]}), Pro {money(pro['monthly_usd'])} "
+               f"({pro['limits'].split('; ')[0]}), Team {money(team['monthly_usd'])} ({team['limits'].split('; ')[1]}) and Scale {money(sc['monthly_usd'])} "
+               f"({sc['limits'].split('; ')[1]}) per month. Credit plans start with Basic at {money(basic['monthly_usd'])}/month; Enterprise is custom (checked {d}).")},
+        {"q": "Does Findymail have a free plan?",
+         "a": f"Yes. Findymail's Free plan includes {fr['limits']}."},
+        {"q": "Is Findymail cheaper if you pay annually?",
+         "a": ("Findymail's pricing page says yearly billing on the credit-based plans gives 2 months free. It does not list separate annual prices "
+               "for the usage-based headline plans.")},
+        {"q": "Did Findymail change its pricing recently?",
+         "a": ("Yes. On Nov 25, 2026 our tracker picked up a new Pro plan at $249/month between Individual ($99) and Team ($399). "
+               "It is one of the real November changes in our November 2026 Pricing Index.")},
+        {"q": "What are the best Findymail alternatives?",
+         "a": ("The closest email and phone finders we track are Prospeo, Hunter, Apollo, FullEnrich, Lusha, Snov.io and RocketReach. "
+               "The full list, sorted by price, is on our Findymail alternatives page.")},
+    ]
+
+
 def answer_free(t):
     n, d = t["name"], t["last_checked"]
     if t["has_free_plan"]:
@@ -461,6 +556,8 @@ def tool_faq(t):
         faq = klenty_faq(t) + [f for f in faq if f["q"] == f"When was {n} pricing last checked?"]
     if t["id"] == "prospeo" and t.get("answer_box"):
         faq = prospeo_faq(t) + [f for f in faq if f["q"] in (f"Is {n} cheaper if you pay annually?", f"When was {n} pricing last checked?")]
+    if t["id"] in ("woodpecker", "findymail") and t.get("answer_box"):
+        faq = (woodpecker_faq(t) if t["id"] == "woodpecker" else findymail_faq(t)) + [f for f in faq if f["q"] == f"When was {n} pricing last checked?"]
     if t["id"] == "aisdr":  # GSC: "aisdr" already ranks near page 1
         faq.insert(1, {
             "q": f"Can I try {n} without a paid subscription?",

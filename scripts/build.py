@@ -299,6 +299,12 @@ def build_month_index(year_month, tools, changes, tracking_since, extra=None):
         f"(lowest {money(lowest)}/mo). The public log recorded {len(month_changes)} typed price_change/plan_change "
         f"row{'s' if len(month_changes) != 1 else ''} in {month_name}; structured plan tables had {raises} raise(s) and {cuts} cut(s) hand-updated."
     )
+    dedupe = extra.get("dedupe", [])
+    real = [d for d in dedupe if d["verdict"] == "Real change"]
+    if dedupe:
+        answer += (f" After merging same-tool repeats and setting aside flip-flops and temporary promos, "
+                   f"{len(real)} real change{'s' if len(real) != 1 else ''} across {len(real)} tool{'s' if len(real) != 1 else ''} "
+                   f"({', '.join(d['tool'] for d in real)}).")
     return {
         "slug": year_month,
         "year_month": year_month,
@@ -323,12 +329,15 @@ def build_month_index(year_month, tools, changes, tracking_since, extra=None):
         "cuts": cuts,
         "categories": cats,
         "changes": month_changes,
+        "dedupe": dedupe,
+        "real_count": len(real),
         "honesty_note": extra.get("honesty_note", ""),
         "next_month_note": extra.get("next_month_note", ""),
         "tracking_since": tracking_since,
         "csv_name": f"pricing-index-{year_month}.csv",
         "csv_href": f"/data/pricing-index-{year_month}.csv",
-        "blurb": f"{len(tools)} tools · median entry {money(median_entry)}/mo · {len(month_changes)} typed log row(s)",
+        "blurb": f"{len(tools)} tools · median entry {money(median_entry)}/mo · {len(month_changes)} typed log row(s)"
+                 + (f" · {len(real)} real change(s) after dedupe" if dedupe else ""),
     }
 
 
@@ -505,6 +514,39 @@ def main():
             "(2026-11-04 EUR pricing redesign). They are listed on /changes/ now but counted in November's index."
         ),
     }
+    nov_extra = {
+        "raises": 1,
+        "cuts": 0,
+        "dedupe": [
+            {"tool": "Instantly", "tool_id": "instantly", "rows": "Nov 3", "verdict": "Real change",
+             "what": "Outreach Hypergrowth raised from $97 to $107/mo monthly ($77.60 to $85.58/mo annual). Hand-updated in tools.json (the 1 raise)."},
+            {"tool": "La Growth Machine", "tool_id": "lagrowthmachine", "rows": "Nov 4, Nov 27", "verdict": "Real change",
+             "what": "Nov 4: pricing redesigned in EUR, paid per sender identity with teammates free (Basic €60 monthly / €50 yearly, Pro €120 / €100, Ultimate €180 / €150). Nov 27 row is a Black Friday code (BF26: €40 / €80 / €120 billed yearly in year one) and is treated as a temporary promo, not a second change."},
+            {"tool": "Reply.io", "tool_id": "replyio", "rows": "Nov 10, Nov 11, Nov 14", "verdict": "Real change",
+             "what": "Three rows merged into one. Nov 10 added first-year annual discount badges (-40% / -25%), Nov 11 dropped the Agency 'starts from $166' text, and Nov 14 the $210 price point was replaced by $499 with 7+ LinkedIn profiles included (extra profiles $49/mo). Structured tools.json table not yet re-verified."},
+            {"tool": "FullEnrich", "tool_id": "fullenrich", "rows": "Nov 13", "verdict": "Real change",
+             "what": "The credit calculator was replaced by a published monthly/annual price table (for example 500 credits $29/mo or $26/mo annual, 1,000 credits $55/mo or $49/mo annual, 15,000 credits $720/mo). The 1,000-credit monthly price matches tools.json."},
+            {"tool": "Snov.io", "tool_id": "snovio", "rows": "Nov 18, Nov 23", "verdict": "Real change",
+             "what": "Nov 18: LinkedIn Automation slot add-on re-priced (annual slot $62 to $55, new 3-month $66 option, volume discounts down to $20/slot); core plans unchanged (verified 2026-11-19). Nov 23 row is a year-end sale banner (up to 50% off) and is treated as a temporary promo."},
+            {"tool": "Findymail", "tool_id": "findymail", "rows": "Nov 10, Nov 13, Nov 25", "verdict": "Real change",
+             "what": "Nov 25: new Pro plan at $249/mo added between Individual $99 and Team $399 (re-checked 2026-11-26). The Nov 10 Basic $49 row and its Nov 13 reversal cancel out and are not counted (the credit-based Basic $49 plan is still listed behind 'See credit-based plans')."},
+            {"tool": "Klenty", "tool_id": "klenty", "rows": "Nov 18", "verdict": "Temporary promo",
+             "what": "Black Friday sale prices ($40 / $56 / $89, was $50 / $70 / $99 annual), which ended Nov 30. Not counted."},
+            {"tool": "Saleshandy", "tool_id": "saleshandy", "rows": "Nov 23", "verdict": "Temporary promo",
+             "what": "List prices replaced by a 'Black Friday special offer' banner. Not counted."},
+            {"tool": "RocketReach", "tool_id": "rocketreach", "rows": "Nov 13, Nov 14, Nov 23, Nov 24", "verdict": "Flip-flop (net zero)",
+             "what": "Nov 13 showed lower prices ($27 / $69 / $329 / $829), reverted to $33 / $75 / $399 / $899 on Nov 14; prices vanished Nov 23 and came back unchanged Nov 24. Not counted."},
+            {"tool": "HubSpot Breeze Intelligence", "tool_id": "hubspot-breeze", "rows": "Nov 13, Nov 14", "verdict": "Flip-flop (net zero)",
+             "what": "One set of price points swapped on Nov 13 and swapped back on Nov 14. Not counted."},
+        ],
+        "honesty_note": (
+            "How we counted: the public log has 20 typed price_change rows for November (no plan_change rows) across 10 tools. "
+            "Same-tool rows are merged into one line per tool. A change that was reversed within the month (flip-flop) or a "
+            "Black Friday / year-end sale banner is listed but not counted as a real change. Raw rows are all shown below."
+        ),
+        "next_month_note": "Late-November Black Friday promos (Klenty, Saleshandy, La Growth Machine, Snov.io) will be checked again in the December index.",
+    }
+    indexes.append(build_month_index("2026-11", tools, changes, tracking_since, nov_extra))
     indexes.append(build_month_index("2026-10", tools, changes, tracking_since, oct_extra))
     render("indexes.html", "/indexes/", lastmod=all_lm, indexes=indexes,
            title=f"AI Sales Tool Pricing Indexes | {site['name']}",
