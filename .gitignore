@@ -15,3 +15,6 @@ node_modules/
 *.key
 *credentials*.json
 *creds*.json
+
+# generated GitHub Pages redirect stubs
+pages-dist/

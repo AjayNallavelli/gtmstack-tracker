@@ -16,8 +16,8 @@ scripts/check_links.py    # internal link checker + rel=sponsored check for affi
 scripts/seed_tools.py     # one-time seed used to create tools.json (do NOT re-run; it overwrites)
 templates/, static/       # HTML templates and CSS; static/root/* is copied verbatim to the site root (Search Console file) (no JS framework; ~2 KB inline JS for filters)
 newsletter/issue-001.md   # draft of the first newsletter issue (not sent)
-site.json                 # site name, base URL, featured price, contact email, newsletter settings
-.github/workflows/daily.yml  # daily scrape + deploy workflow (enabled on GitHub; see "Live hosting")
+site.json                 # site name, base URL, featured price, newsletter settings
+.github/workflows/daily.yml  # daily scrape + commit; Vercel rebuilds the live site from main
 ```
 
 ## Run it
@@ -52,30 +52,24 @@ All generated from `data/tools.json` only (no invented prices; contact-sales too
 - **Diffs can be noisy.** Promo banners and A/B tests can trigger `copy_change` entries. Review them before they go into the newsletter.
 - **"From $X/mo" is the lowest listed paid price.** It may be an annual or per-seat price. Each pricing table shows monthly and annual prices separately.
 
-## Live hosting (GitHub Pages)
+## Live hosting (Vercel)
 
-Live at https://ajaynallavelli.github.io/gtmstack-tracker/ from repo https://github.com/AjayNallavelli/gtmstack-tracker.
+Live at https://gtmstack.vercel.app/. The public site is a static export of `dist/`, rebuilt on every push to `main`.
+
 `.github/workflows/daily.yml` runs daily at 02:30 UTC (08:00 IST), and also on manual dispatch and on code pushes to `main`. A scheduled or manual run does four things in order:
 1. Snapshots and diffs every pricing page.
 2. Commits `data/` changes back to `main` as `gtmstack-bot`.
-3. Builds the site and checks links.
-4. Deploys with `actions/deploy-pages`.
+3. Builds the site, checks links, and writes GitHub Pages redirect stubs (`pages-dist/`).
+4. Deploys those stubs with `actions/deploy-pages`, so the old GitHub Pages URL forwards visitors (meta refresh + canonical) to the matching page on the new host. GitHub Pages cannot send HTTP 301s.
 
-A code push skips the scrape and only rebuilds and deploys.
-
-**Status (checked 2026-10-19):** the `daily-scrape-and-deploy` workflow is enabled (active) on GitHub. The first manual-dispatch run (full scrape + deploy) and every push run since have succeeded. The first scheduled run is due 2026-10-20 at 02:30 UTC.
+A code push skips the scrape and only rebuilds and deploys the redirects. Vercel builds the real site from the same commit (install `jinja2`, run `python scripts/build.py`, output `dist/`).
 
 **First CI run = new baseline.** The runner sits in a different region from the box that made the original baseline, so some vendors show other currencies. When `data/ci_baseline.json` is missing, the scraper runs with `--rebaseline`: it saves snapshots but logs no diffs, then creates the marker. Delete the marker to re-baseline again, or run `python scripts/snapshot.py --rebaseline` by hand.
 
-**Sub-path hosting.** `base_url` in `site.json` contains `/gtmstack-tracker`. The build adds that prefix to every root-relative `href`/`src`/`action`. To preview locally at the root, build with `SITE_URL=http://localhost:8787 python scripts/build.py`. For a custom domain later, set `base_url` to the domain, add a CNAME in Pages settings, and rebuild.
+## Custom domain
 
-Note: crawlers only read `robots.txt` at a domain root, so the sub-path copy has no effect. Submit `sitemap.xml` in Google Search Console instead, or move to a custom domain.
+Set `base_url` in `site.json` (or `SITE_URL` at build time) to the real domain so canonicals and the sitemap stay correct, then add the domain in the Vercel project. The GitHub Pages redirects will keep sending the old URLs to whatever `base_url` is.
 
-## Other free hosting options
-
-1. **GitHub (free).** Create a repo, push this folder (`.gitignore` excludes `.venv`, `dist` and `scratch`), then turn on *Settings → Pages → Source: GitHub Actions*. `.github/workflows/daily.yml` then scrapes daily at 08:00 IST, commits the snapshots, builds the site and deploys it to GitHub Pages. Public repos get unlimited Actions minutes; private repos get 2,000 free minutes a month, and this job uses about 2–3 minutes a day.
-2. **Or Cloudflare Pages (free).** Connect the repo with build command `pip install -r requirements.txt && python scripts/build.py` and output folder `dist`. Keep the GitHub Action for the daily scrape (remove its deploy steps); each commit triggers a Cloudflare rebuild. Cloudflare also adds free analytics.
-3. **Domain.** Set `base_url` in `site.json`, or `SITE_URL` in the workflow, to the real domain so canonicals and the sitemap are correct. Then add the domain in Pages or Cloudflare.
 
 ## Newsletter provider options (not set up)
 
@@ -92,16 +86,16 @@ Note: crawlers only read `robots.txt` at a domain root, so the sub-path copy has
 ## Monetization hooks
 
 - Affiliates: Instantly (reported 20–40% recurring), Smartlead (15–35%), Clay (20%), and others. Join each program, then paste the links into `affiliate_url`.
-- Paid featured listing: `/get-featured/` offers a $99/month launch price for the first 5 sponsors (pinned spot at the top of the category, Featured badge, weekly newsletter mention). Price and contact address (`contact_email`, currently ajay-desk@mail.grokbot.com) live in `site.json`.
+- Paid featured listing: `/get-featured/` offers a $99/month launch price for the first 5 sponsors (pinned spot at the top of the category, Featured badge, weekly newsletter mention). Price lives in `site.json`. Vendors can reach GTMStack via [@GTMStackHQ](https://x.com/GTMStackHQ) on X.
 - Newsletter sponsor slot: rates on request; the draft issue invites sponsors to reply.
 
 ## Open pricing dataset (CC BY 4.0)
 
 The pricing data behind the site is published as open data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 
-- CSV, one row per plan: [`data/pricing.csv`](data/pricing.csv), also live at https://ajaynallavelli.github.io/gtmstack-tracker/data/pricing.csv
-- JSON, full tool records: https://ajaynallavelli.github.io/gtmstack-tracker/data/tools.json
-- Real price and plan changes: https://ajaynallavelli.github.io/gtmstack-tracker/data/changes.json
-- Monthly Pricing Index (October 2026): https://ajaynallavelli.github.io/gtmstack-tracker/indexes/2026-10/ — frozen CSV [`data/pricing-index-2026-10.csv`](data/pricing-index-2026-10.csv) (same columns as `pricing.csv`, regenerated from `tools.json` plan rows for that index filename)
+- CSV, one row per plan: [`data/pricing.csv`](data/pricing.csv), also live at https://gtmstack.vercel.app/data/pricing.csv
+- JSON, full tool records: https://gtmstack.vercel.app/data/tools.json
+- Real price and plan changes: https://gtmstack.vercel.app/data/changes.json
+- Monthly Pricing Index (October 2026): https://gtmstack.vercel.app/indexes/2026-10/ — frozen CSV [`data/pricing-index-2026-10.csv`](data/pricing-index-2026-10.csv) (same columns as `pricing.csv`, regenerated from `tools.json` plan rows for that index filename)
 
-Columns: `tool_id, tool, category, website, pricing_url, pricing_status, plan, monthly_usd, annual_monthly_usd, limits, note, billing_note, has_free_plan, date_checked`. Blank prices mean the vendor doesn't publish one (contact sales). The file is rebuilt on every daily run. Please credit "GTMStack Tracker" with a link to https://ajaynallavelli.github.io/gtmstack-tracker/.
+Columns: `tool_id, tool, category, website, pricing_url, pricing_status, plan, monthly_usd, annual_monthly_usd, limits, note, billing_note, has_free_plan, date_checked`. Blank prices mean the vendor doesn't publish one (contact sales). The file is rebuilt on every daily run. Please credit "GTMStack Tracker" with a link to https://gtmstack.vercel.app/.
