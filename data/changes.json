@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-04",
+  "tool_id": "11x",
+  "tool": "11x",
+  "type": "price_change",
+  "summary": "Pricing page changed: removed $4.",
+  "added": [],
+  "removed": [
+   "$4"
+  ],
+  "previous_date": "2026-12-03",
+  "diff": [
+   "-01",
+   "-$4",
+   "-03",
+   "-$",
+   "-SDR",
+   "-hours reallocated to high-value work monthly",
+   "+Case study",
+   "+How LAB Group generated over $1M+ in pipeline with 11x",
+   "+Case study",
+   "+How Leica Biosystems generated $4M in pipeline and built a full-funnel GTM motion with 11x",
+   "+leading companies",
+   "+$4M"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-04",
+  "tool_id": "warmy",
+  "tool": "Warmy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-03",
+  "diff": [
+   "-7000+ businesses rely on Warmy",
+   "+35,000+ businesses rely on Warmy"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "tool_id": "aisdr",
   "tool": "AiSDR",
