@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-05",
+  "tool_id": "11x",
+  "tool": "11x",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-04",
+  "diff": [
+   "-$4M",
+   "+$0M"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "tool_id": "smartlead",
+  "tool": "Smartlead",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-04",
+  "diff": [
+   "-*",
+   "+and get 50% off on your first month on any plan"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "tool_id": "snovio",
+  "tool": "Snov.io",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $29.25, $74.25; removed $221.4, $234, $4,428, $50, $594.",
+  "added": [
+   "$29.25",
+   "$74.25"
+  ],
+  "removed": [
+   "$221.4",
+   "$234",
+   "$4,428",
+   "$50",
+   "$594"
+  ],
+  "previous_date": "2026-12-04",
+  "diff": [
+   "+with one that",
+   "+starts at $39",
+   "-$39",
+   "-to get 10% off",
+   "-$20",
+   "+$29.25",
+   "-Save $234 /year",
+   "+Save $",
+   "-$99",
+   "-to get 10% off",
+   "-$50",
+   "+$74.25",
+   "-Save $594 /year",
+   "+Save $",
+   "--50% off",
+   "+Includes unlimited team seats",
+   "-Build scalable sales in 2027 and save up to",
+   "-$4,428",
+   "-Start 2027 right – grow sales and save up to",
+   "-$221.4",
+   "-.",
+   "+Hide all features"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-05",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-04",
   "tool_id": "11x",
   "tool": "11x",
