@@ -1,0 +1,23 @@
+{
+ "id": "salesloft",
+ "status": "ok",
+ "method": "http",
+ "url": "https://www.salesloft.com/pricing",
+ "hash": "a69dbb5b64a2b348",
+ "price_tokens": [
+  "$1.3"
+ ],
+ "pricing_lines": [
+  "Salesloft Pricing & Packages | Salesloft",
+  "Talk to Sales",
+  "Add-on categories",
+  "Additional AI agents & capabilities can be added per seat without forcing you into a higher tier.",
+  "A lower tech bill",
+  "Unify your tech stack: Keep what is helpful and eliminate what you no longer need. Salesloft has helped companies reduce tech stack costs by $1.3 million.",
+  "Read the story",
+  "$3M+",
+  "Is there Salesloft pricing per user or per team?",
+  "Salesloft pricing is per user, for core packages and add-ons. Your Salesloft cost per user depends on the package and add-ons you choose and how many people use Salesloft."
+ ],
+ "date": "2026-12-07"
+}
