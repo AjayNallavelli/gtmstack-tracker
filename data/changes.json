@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-08",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-07",
+  "diff": [
+   "+100",
+   "+No Monthly Limit",
+   "+250",
+   "+No Monthly Limit",
+   "+1,000",
+   "+No Monthly Limit",
+   "+Paid Annual Lookups",
+   "+No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-08",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-07",
   "tool_id": "woodpecker",
   "tool": "Woodpecker",
