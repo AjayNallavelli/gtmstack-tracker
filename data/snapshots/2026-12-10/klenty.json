@@ -1,0 +1,34 @@
+{
+ "id": "klenty",
+ "status": "ok",
+ "method": "http",
+ "url": "https://www.klenty.com/pricing/",
+ "hash": "4896165bcfc6c932",
+ "price_tokens": [
+  "$1,200",
+  "$100",
+  "$200",
+  "$240"
+ ],
+ "pricing_lines": [
+  "Unlimited Users On Every Plan",
+  "Pay only for the volume you need, not per seat. Start with a 14-day free trial.",
+  "across every channel",
+  "$100",
+  "per month, billed annually",
+  "Save",
+  "$240",
+  "annually",
+  "+",
+  "$100",
+  "+",
+  "$200",
+  "How do prospect limits work?",
+  "Choose a tier based on active prospects — from 8K ($100/mo) to 150K ($1,200/mo). Each prospect can be reached across every channel.",
+  "Can I add a power dialer?",
+  "Yes. The Power & Parallel Dialer with Call Intelligence is a $100/mo add-on. Dynamic Presence (local area-code dialing) is an additional $200/mo.",
+  "Is there a free trial?",
+  "Yes. Try Multi-Channel free for 14 days — email, LinkedIn, calling, everything included. No credit card needed."
+ ],
+ "date": "2026-12-10"
+}

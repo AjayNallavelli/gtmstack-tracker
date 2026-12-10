@@ -1,0 +1,37 @@
+{
+ "id": "zoominfo",
+ "status": "ok",
+ "method": "http",
+ "url": "https://www.zoominfo.com/pricing",
+ "hash": "f765c3dab31a642c",
+ "price_tokens": [
+  "$3K"
+ ],
+ "pricing_lines": [
+  "ZoomInfo Pricing: Packages Start From $3K",
+  "Flexible pricing. Choose how you pay.",
+  "Add a contact or company once. Every update for the next 12 months is free.",
+  "Teams packages start at $3K per year.",
+  "Rather try it first?",
+  "Start a free trial",
+  "Starting at",
+  "$3K",
+  "Get pricing",
+  "Start free trial",
+  "Everything in Teams, plus advanced admin and compliance controls.",
+  "Talk to sales.",
+  ", or",
+  "start a free trial",
+  "per record.",
+  "A record is a contact or company you add. You pay for it once, and every update and re-pull for the next 12 months is free. On every package, whichever way you pay.",
+  "Others",
+  "Cheap per call, variable per month. Nobody knows the bill until it lands.",
+  "Uber is an example account. Counts are illustrative.",
+  "Free trial",
+  "See all 36 features",
+  "Free trial",
+  "Try GTM One on your own accounts",
+  "Start a free trial"
+ ],
+ "date": "2026-12-10"
+}
