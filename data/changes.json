@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-11",
+  "tool_id": "replyio",
+  "tool": "Reply.io",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-10",
+  "diff": [
+   "-Apply 20% off",
+   "+Book a demo"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-10",
   "tool_id": "replyio",
   "tool": "Reply.io",
