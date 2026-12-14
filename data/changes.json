@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-14",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-14",
+  "tool_id": "warmy",
+  "tool": "Warmy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-13",
+  "diff": [
+   "-â",
+   "+Meet a consultant"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "tool_id": "findymail",
   "tool": "Findymail",
