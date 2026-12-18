@@ -1,5 +1,102 @@
 [
  {
+  "date": "2026-12-18",
+  "tool_id": "lemlist",
+  "tool": "lemlist",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-17",
+  "diff": [
+   "-ES",
+   "-Get 1 entire month of Lemlist for free",
+   "+PT",
+   "+Get 1 entire month of lemlist for free",
+   "-You've unlocked an extended 30 day free trial of Lemlist - perks of checking out Tim Yakubson's content : )",
+   "+You've unlocked an extended 30 day free trial of lemlist - perks of checking out Tim Yakubson's content : )",
+   "-Get emails, phones, and other key top 25+ providers.",
+   "+Get emails, phones, and other key data from 25+ providers."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "saleshandy",
+  "tool": "Saleshandy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-17",
+  "diff": [
+   "+Get up to 50 Credits FREE",
+   "-Is there any limit to the number of emails?",
+   "-Is there any limitation during 7-day free trial period?",
+   "++",
+   "+Yes, there is a monthly limit on the total number of emails you can send from Saleshandy. But, the restriction to send the number of emails daily depends on your ESP (Email Service Provider).",
+   "+Is there any limitation during 7-day free trial period?",
+   "++",
+   "+Yes, it is not allowed to send more than 100 emails in the 7-day free trial. If you want to send out more than 100 emails then you need to upgrade your account to the paid plan.",
+   "-Start your free trial",
+   "+Work email",
+   "+Start free"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "mailshake",
+  "tool": "Mailshake",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-17",
+  "diff": [
+   "-Training and support resources available on all plans.",
+   "-1 email address per account",
+   "+1 email address",
+   "-Live Training",
+   "+Compare"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "lusha",
+  "tool": "Lusha",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-17",
+  "diff": [
+   "-For teams larger than 5 users, please reach out to our Sales team."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-17",
+  "diff": [
+   "-100",
+   "-No Monthly Limit",
+   "-250",
+   "-No Monthly Limit",
+   "-1,000",
+   "-No Monthly Limit",
+   "-Paid Annual Lookups",
+   "-No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-18",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-17",
   "tool_id": "rocketreach",
   "tool": "RocketReach",
