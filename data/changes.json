@@ -1,5 +1,92 @@
 [
  {
+  "date": "2026-12-22",
+  "tool_id": "saleshandy",
+  "tool": "Saleshandy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-21",
+  "diff": [
+   "-Get up to 50 Credits FREE",
+   "-)",
+   "+Real feedback from teams using Lead Finder to build pipeline."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "tool_id": "mailshake",
+  "tool": "Mailshake",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-21",
+  "diff": [
+   "+Mailshake Pricing & Plans: Sales Engagement from $29/mo"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-21",
+  "diff": [
+   "+100",
+   "+No Monthly Limit",
+   "+250",
+   "+No Monthly Limit",
+   "+1,000",
+   "+No Monthly Limit",
+   "+Paid Annual Lookups",
+   "+No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-20",
+  "diff": [
+   "+Credits roll over up to 2x your plan",
+   "+Unused credits roll over month-to-month, up to 2x your monthly allowance. No \"use it or lose it\". Your credits are there when you need them.",
+   "+API access",
+   "+Free API access on all plans. Build custom workflows, integrate with your internal tools, automate prospecting at scale.",
+   "+Team accounts",
+   "+Share credits across your team. Manage users, track usage, and collaborate without paying per seat."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-22",
+  "tool_id": "warmy",
+  "tool": "Warmy",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $48.99; removed $49.",
+  "added": [
+   "$48.99"
+  ],
+  "removed": [
+   "$49"
+  ],
+  "previous_date": "2026-12-21",
+  "diff": [
+   "-$49",
+   "+$48.99",
+   "-$49",
+   "+$48.99",
+   "-$49",
+   "+$48.99"
+  ]
+ },
+ {
   "date": "2026-12-21",
   "tool_id": "findymail",
   "tool": "Findymail",
