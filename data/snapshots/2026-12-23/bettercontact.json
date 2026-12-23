@@ -1,0 +1,6 @@
+{
+ "id": "bettercontact",
+ "date": "2026-12-23",
+ "status": "error",
+ "error": "http: HTTPSConnectionPool(host='bettercontact.rocks', port=443): Max retries exceeded with url: /pricing/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='bettercontact.rocks', port=443) at 0x7f2 | impersonate: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. | chrome: Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp03ntogh5', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux "
+}

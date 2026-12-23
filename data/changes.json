@@ -1,5 +1,109 @@
 [
  {
+  "date": "2026-12-23",
+  "tool_id": "smartlead",
+  "tool": "Smartlead",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-22",
+  "diff": [
+   "+Smartlead Pricing: Cold Email Plans from $39/Month"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "snovio",
+  "tool": "Snov.io",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $50K.",
+  "added": [
+   "$50K"
+  ],
+  "removed": [],
+  "previous_date": "2026-12-22",
+  "diff": [
+   "+$50K+"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "clay",
+  "tool": "Clay",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-22",
+  "diff": [
+   "-Start for free",
+   "+Start free trial",
+   "+Start free trial",
+   "+Start free trial",
+   "+Start free trial"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "zoominfo",
+  "tool": "ZoomInfo",
+  "type": "price_change",
+  "summary": "Pricing page changed: removed $10K.",
+  "added": [],
+  "removed": [
+   "$10K"
+  ],
+  "previous_date": "2026-12-22",
+  "diff": [
+   "-Packages start at $3K per year.",
+   "+Starter packages start at $3K per year.",
+   "-Starting at",
+   "-$10K",
+   "-Get pricing",
+   "-Start free trial",
+   "-Everything in Pro, plus advanced admin and compliance controls.",
+   "-Talk to sales",
+   "+Everything in Starter, plus advanced admin and compliance controls.",
+   "+Talk to sales."
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-22",
+  "diff": [
+   "-100",
+   "-No Monthly Limit",
+   "-250",
+   "-No Monthly Limit",
+   "-1,000",
+   "-No Monthly Limit",
+   "-Paid Annual Lookups",
+   "-No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-23",
+  "tool_id": "bettercontact",
+  "tool": "BetterContact",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-22",
   "tool_id": "saleshandy",
   "tool": "Saleshandy",
