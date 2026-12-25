@@ -1,5 +1,115 @@
 [
  {
+  "date": "2026-12-25",
+  "tool_id": "hubspot-breeze",
+  "tool": "HubSpot Breeze Intelligence (Data Hub)",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $1,050, $10, $100, $2,500, $26, $59, $945; removed $2,000, $20, $45, $7, $720, $75, $800.",
+  "added": [
+   "$1,050",
+   "$10",
+   "$100",
+   "$2,500",
+   "$26",
+   "$59",
+   "$945"
+  ],
+  "removed": [
+   "$2,000",
+   "$20",
+   "$45",
+   "$7",
+   "$720",
+   "$75",
+   "$800"
+  ],
+  "previous_date": "2026-12-24",
+  "diff": [
+   "-$0",
+   "+CA$0",
+   "-$7",
+   "+CA$10",
+   "-$20",
+   "+CA$26",
+   "-$720",
+   "+CA$945",
+   "-$800",
+   "+CA$1,050",
+   "-$45",
+   "+CA$59",
+   "-$2,000",
+   "+CA$2,500",
+   "-$75",
+   "+CA$100",
+   "-$7",
+   "+CA$10",
+   "-$720",
+   "+CA$945",
+   "-$2,000",
+   "+CA$2,500",
+   "-$7",
+   "+CA$10",
+   "-$720",
+   "+CA$945",
+   "-$2,000",
+   "+CA$2,500"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $27, $329, $69, $829; removed $33, $399, $75, $899.",
+  "added": [
+   "$27",
+   "$329",
+   "$69",
+   "$829"
+  ],
+  "removed": [
+   "$33",
+   "$399",
+   "$75",
+   "$899"
+  ],
+  "previous_date": "2026-12-24",
+  "diff": [
+   "-$33",
+   "+$27",
+   "-$399 billed annually",
+   "+$329 USD billed annually",
+   "-$75",
+   "+$69",
+   "-$899 billed annually",
+   "+$829 USD billed annually",
+   "-$1,699 billed annually",
+   "+$1,699 USD billed annually",
+   "-100",
+   "-No Monthly Limit",
+   "-250",
+   "-No Monthly Limit",
+   "-1,000",
+   "-No Monthly Limit",
+   "-Paid Annual Lookups",
+   "-No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-25",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-24",
   "tool_id": "zoominfo",
   "tool": "ZoomInfo",
