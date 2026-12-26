@@ -1,5 +1,132 @@
 [
  {
+  "date": "2026-12-26",
+  "tool_id": "zoominfo",
+  "tool": "ZoomInfo",
+  "type": "price_change",
+  "summary": "Pricing page changed: removed $10K.",
+  "added": [],
+  "removed": [
+   "$10K"
+  ],
+  "previous_date": "2026-12-25",
+  "diff": [
+   "-Packages start at $3K per year.",
+   "+Starter packages start at $3K per year.",
+   "-Starting at",
+   "-$10K",
+   "-Get pricing",
+   "-Start free trial",
+   "-Everything in Pro, plus advanced admin and compliance controls.",
+   "-Talk to sales",
+   "+Everything in Starter, plus advanced admin and compliance controls.",
+   "+Talk to sales."
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "tool_id": "hubspot-breeze",
+  "tool": "HubSpot Breeze Intelligence (Data Hub)",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $2,000, $20, $45, $7, $720, $75, $800; removed $1,050, $10, $100, $2,500, $26, $59, $945.",
+  "added": [
+   "$2,000",
+   "$20",
+   "$45",
+   "$7",
+   "$720",
+   "$75",
+   "$800"
+  ],
+  "removed": [
+   "$1,050",
+   "$10",
+   "$100",
+   "$2,500",
+   "$26",
+   "$59",
+   "$945"
+  ],
+  "previous_date": "2026-12-25",
+  "diff": [
+   "-CA$0",
+   "+$0",
+   "-CA$10",
+   "+$7",
+   "-CA$26",
+   "+$20",
+   "-CA$945",
+   "+$720",
+   "-CA$1,050",
+   "+$800",
+   "-CA$59",
+   "+$45",
+   "-CA$2,500",
+   "+$2,000",
+   "-CA$100",
+   "+$75",
+   "-CA$10",
+   "+$7",
+   "-CA$945",
+   "+$720",
+   "-CA$2,500",
+   "+$2,000",
+   "-CA$10",
+   "+$7",
+   "-CA$945",
+   "+$720",
+   "-CA$2,500",
+   "+$2,000"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "price_change",
+  "summary": "Pricing page changed: new price points $33, $399, $75, $899; removed $27, $329, $69, $829.",
+  "added": [
+   "$33",
+   "$399",
+   "$75",
+   "$899"
+  ],
+  "removed": [
+   "$27",
+   "$329",
+   "$69",
+   "$829"
+  ],
+  "previous_date": "2026-12-25",
+  "diff": [
+   "-$27",
+   "+$33",
+   "-$329 USD billed annually",
+   "+$399 billed annually",
+   "-$69",
+   "+$75",
+   "-$829 USD billed annually",
+   "+$899 billed annually",
+   "-$1,699 USD billed annually",
+   "+$1,699 billed annually",
+   "+100",
+   "+No Monthly Limit",
+   "+250",
+   "+No Monthly Limit",
+   "+1,000",
+   "+No Monthly Limit",
+   "+Paid Annual Lookups",
+   "+No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-25",
   "tool_id": "hubspot-breeze",
   "tool": "HubSpot Breeze Intelligence (Data Hub)",
