@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-28",
+  "tool_id": "lusha",
+  "tool": "Lusha",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-27",
+  "diff": [
+   "+: Free",
+   "-Choose plan",
+   "+: Starter",
+   "+Choose Plan",
+   "+: Free",
+   "-On",
+   "-monthly plans, as long as you’re subscribed, your unused credits will roll over and accumulate up to twice the credit limit according to your plan.",
+   "+What happens if I don’t use all our credits in a month?",
+   "+On monthly Pro and Premium plans, as long as you’re subscribed, your unused credits will roll over and accumulate up to twice your plan’s monthly credit limit. Free and Starter credits don’t roll over."
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "tool_id": "rocketreach",
+  "tool": "RocketReach",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-27",
+  "diff": [
+   "+100",
+   "+No Monthly Limit",
+   "+250",
+   "+No Monthly Limit",
+   "+1,000",
+   "+No Monthly Limit",
+   "+Paid Annual Lookups",
+   "+No Monthly Limit"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2026-12-28",
+  "tool_id": "warmy",
+  "tool": "Warmy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-27",
+  "diff": [
+   "-Meet a consultant",
+   "+Meet a Consultant"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "tool_id": "replyio",
   "tool": "Reply.io",
