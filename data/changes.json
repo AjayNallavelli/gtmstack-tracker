@@ -1,5 +1,34 @@
 [
  {
+  "date": "2027-01-01",
+  "tool_id": "woodpecker",
+  "tool": "Woodpecker",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-31",
+  "diff": [
+   "-annual plans. Start the new year with a solid plan for outbound."
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "tool_id": "saleshandy",
+  "tool": "Saleshandy",
+  "type": "copy_change",
+  "summary": "Pricing page wording/plan text changed (no price points changed).",
+  "previous_date": "2026-12-31",
+  "diff": [
+   "+Get up to 50 Credits FREE"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2026-12-31",
   "tool_id": "lusha",
   "tool": "Lusha",
