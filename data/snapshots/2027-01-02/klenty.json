@@ -1,0 +1,41 @@
+{
+ "id": "klenty",
+ "status": "ok",
+ "method": "http",
+ "url": "https://www.klenty.com/pricing/",
+ "hash": "48ae589b210650d7",
+ "price_tokens": [
+  "$100",
+  "$150",
+  "$200",
+  "$250",
+  "$360"
+ ],
+ "pricing_lines": [
+  "Unlimited Users On Every Plan",
+  "Pay only for the volume you need, not per seat. Start with a 14-day free trial.",
+  "calling-only outreach",
+  "$150",
+  "per month, billed annually",
+  "Save",
+  "$360",
+  "annually",
+  "Dialer",
+  "$150/mo",
+  "Dialer",
+  "$250/mo",
+  "+",
+  "$200",
+  "What if my team needs more dials?",
+  "Upgrade your tier anytime — from 250 to 1,500 dials/day. Need more than 1,500? Talk to Sales for Enterprise volume.",
+  "13",
+  "Countries not listed are quoted per account. India is priced per user, not on dial credits.",
+  "Are phone numbers included?",
+  "Yes. Basic includes 5 US numbers. Dynamic Presence ($200/mo add-on) lets you call from local area codes.",
+  "Can I add calling to Multi-Channel instead?",
+  "Yes. The Power & Parallel Dialer ($100/mo) can be added as an add-on to any Multi-Channel plan.",
+  "Is there a free trial for the dialer?",
+  "Yes. Try the full dialer free for 14 days — power dialing, call recording, everything included. No credit card needed."
+ ],
+ "date": "2027-01-02"
+}

@@ -1,5 +1,43 @@
 [
  {
+  "date": "2027-01-02",
+  "tool_id": "zoominfo",
+  "tool": "ZoomInfo",
+  "type": "price_change",
+  "summary": "Pricing page changed: removed $10K.",
+  "added": [],
+  "removed": [
+   "$10K"
+  ],
+  "previous_date": "2027-01-01",
+  "diff": [
+   "-Packages start at $3K per year.",
+   "+Starter packages start at $3K per year.",
+   "-Starting at",
+   "-$10K",
+   "-Get pricing",
+   "-Start free trial",
+   "-Everything in Pro, plus advanced admin and compliance controls.",
+   "-Talk to sales",
+   "+Everything in Starter, plus advanced admin and compliance controls.",
+   "+Talk to sales."
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "tool_id": "findymail",
+  "tool": "Findymail",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
+  "date": "2027-01-02",
+  "tool_id": "prospeo",
+  "tool": "Prospeo",
+  "type": "fetch_failed",
+  "summary": "Pricing page could not be fetched; will retry next run."
+ },
+ {
   "date": "2027-01-01",
   "tool_id": "woodpecker",
   "tool": "Woodpecker",
